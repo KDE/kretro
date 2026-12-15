@@ -38,6 +38,7 @@
   <name xml:lang="sv">Kretro</name>
   <name xml:lang="tr">K Retro</name>
   <name xml:lang="uk">KRetro</name>
+  <name xml:lang="uz">KRetro</name>
   <name xml:lang="zh-CN">KRetro 模拟器前端</name>
   <name xml:lang="zh-TW">KRetro</name>
   <summary>Libretro emulation frontend for Plasma</summary>
@@ -68,6 +69,7 @@
   <summary xml:lang="sv">Libretro-emuleringsgränssnitt för Plasma</summary>
   <summary xml:lang="tr">Plasma için Libretro öykünme ön yüzü</summary>
   <summary xml:lang="uk">Оболонка емуляції Libretro для Плазми</summary>
+  <summary xml:lang="uz">Plasma uçun Libretro emulyatsiya grafik interfeysi</summary>
   <summary xml:lang="zh-CN">Plasma 的 Libretro 模拟器前端程序</summary>
   <summary xml:lang="zh-TW">Plasma 用的 Libretro 模擬器前端</summary>
   <metadata_license>FSFAP</metadata_license>
@@ -103,6 +105,7 @@
     <p xml:lang="sv">Kretro är ett Libretro-emuleringsgränssnitt skrivet i Qt/Kirigami, konstruerat för Plasma skrivbord, mobil och storskärm.</p>
     <p xml:lang="tr">K Retro, Plasma Masaüstü, Cep ve Büyükekran için tasarlanmış, Qt/Kirigami ile yazılmış bir Libretro ön yüzüdür.</p>
     <p xml:lang="uk">KRetro — оболонка Libretro, яку написано на Qt/Kirigami, розроблено для Плазми для робочих станцій, мобільних пристроїв та пристроїв з великим екраном.</p>
+    <p xml:lang="uz">KRetro — Qt/Kirigami’da yozilgan Libretro grafik interfeysi bölib, Plasma Desktop, Mobile va Bigscreen uçun möljalangan.</p>
     <p xml:lang="zh-CN">KRetro 是一款 Libretro 前端程序，使用 Qt/Kirigami 编写，为 Plasma 桌面、手机和大屏幕设计。</p>
     <p xml:lang="zh-TW">KRetro 是一個用 Qt/Kirigami 撰寫的 Libretro 前端，設計給 Plasma 桌面、行動與大螢幕使用。</p>
     <p>It allows you to play games for retro consoles by supplying a ROM and Libretro core.</p>
@@ -131,6 +134,7 @@
     <p xml:lang="sv">Det låter dig spela spel för gammaldags spelkonsoler genom att tillhandahålla ett ROM och Librettos kärna.</p>
     <p xml:lang="tr">Bir ROM sağlayarak ve Libretro çekirdeğini kullanarak retro konsollara ait oyunları oynamanıza olanak tanır.</p>
     <p xml:lang="uk">Програма надає вам змогу грати в ігри для ретроконсолей на основі ROM та програмного ядра Libretro.</p>
+    <p xml:lang="uz">U ROM fayli va Libretro yadrosini taqdim etiş orqali retro konsollar uçun öyinlarni öynaş imkonini beradi.</p>
     <p xml:lang="zh-CN">您只需提供游戏 ROM 和 Libretro 核心，即可畅玩各种经典游戏机上的电子游戏。</p>
     <p xml:lang="zh-TW">它讓您遊玩復古遊戲機的遊戲，只要提供 ROM 和 Libretro 核心。</p>
   </description>
@@ -163,6 +167,7 @@
       <caption xml:lang="tr">Taşınabilir — Oyun kitaplığı</caption>
       <caption xml:lang="ug">كۆچمە - ئويۇن ئامبىرى</caption>
       <caption xml:lang="uk">Мобільний – Бібліотека ігор</caption>
+      <caption xml:lang="uz">Mobil — Öyinlar kutubxonasi</caption>
       <caption xml:lang="zh-CN">手机 - 游戏库</caption>
       <caption xml:lang="zh-TW">手機 - 遊戲庫</caption>
       <image>https://cdn.kde.org/screenshots/kretro/kretro-mobile-game-library.png</image>
@@ -195,6 +200,7 @@
       <caption xml:lang="tr">Masaüstü — Oyun kitaplığı</caption>
       <caption xml:lang="ug">ئۈستەلئۈستى - ئويۇن ئامبىرى</caption>
       <caption xml:lang="uk">Робоча станція – Бібліотека ігор</caption>
+      <caption xml:lang="uz">Iş stoli — Öyinlar kutubxonasi</caption>
       <caption xml:lang="zh-CN">桌面 - 游戏库</caption>
       <caption xml:lang="zh-TW">桌面 - 遊戲庫</caption>
       <image>https://cdn.kde.org/screenshots/kretro/kretro-desktop-game-library.png</image>
@@ -226,6 +232,7 @@
       <caption xml:lang="tr">Taşınabilir — Oyuncu</caption>
       <caption xml:lang="ug">كۆچمە - ئويۇنچى</caption>
       <caption xml:lang="uk">Мобільний – Програвач ігор</caption>
+      <caption xml:lang="uz">Mobil — Öyin ijroçisi</caption>
       <caption xml:lang="zh-CN">手机 - 游戏模拟器</caption>
       <caption xml:lang="zh-TW">手機 - 遊玩介面</caption>
       <image>https://cdn.kde.org/screenshots/kretro/kretro-mobile-player.png</image>
@@ -257,6 +264,7 @@
       <caption xml:lang="tr">Masaüstü — Oyuncu</caption>
       <caption xml:lang="ug">ئۈستەلئۈستى - ئويۇنچى</caption>
       <caption xml:lang="uk">Робоча станція – Програвач ігор</caption>
+      <caption xml:lang="uz">Iş stoli — Öyin ijroçisi</caption>
       <caption xml:lang="zh-CN">桌面 - 游戏模拟器</caption>
       <caption xml:lang="zh-TW">桌面 - 遊玩介面</caption>
       <image>https://cdn.kde.org/screenshots/kretro/kretro-desktop-player.png</image>
@@ -287,6 +295,7 @@
       <caption xml:lang="sv">Mobil: Hantering av sparplatser</caption>
       <caption xml:lang="tr">Taşınabilir — Yuva kaydı yöneticisi</caption>
       <caption xml:lang="uk">Мобільний – Керування слотами ігор</caption>
+      <caption xml:lang="uz">Mobil — Saqlaş uyalari boşqaruvçisi</caption>
       <caption xml:lang="zh-CN">手机 - 即时存档管理器</caption>
       <caption xml:lang="zh-TW">手機 - 存檔槽管理器</caption>
       <image>https://cdn.kde.org/screenshots/kretro/kretro-mobile-save-slots.png</image>
@@ -317,6 +326,7 @@
       <caption xml:lang="sv">Skrivbord: Hantering av sparplatser</caption>
       <caption xml:lang="tr">Masaüstü — Yuva kaydı yöneticisi</caption>
       <caption xml:lang="uk">Робоча станція – Керування слотами ігор</caption>
+      <caption xml:lang="uz">Iş stoli — Saqlaş uyalari boşqaruvçisi</caption>
       <caption xml:lang="zh-CN">桌面 - 即时存档管理器</caption>
       <caption xml:lang="zh-TW">桌面 - 存檔槽管理器</caption>
       <image>https://cdn.kde.org/screenshots/kretro/kretro-desktop-save-slots.png</image>
@@ -354,6 +364,7 @@
         <p xml:lang="sv">Första alfautgåva</p>
         <p xml:lang="tr">İlk alfa yayımı!</p>
         <p xml:lang="uk">Перший тестовий випуск!</p>
+        <p xml:lang="uz">Birinçi alfa reliz!</p>
         <p xml:lang="zh-CN">首个 alpha 版发布！</p>
         <p xml:lang="zh-TW">第一個 alpha 版本！</p>
       </description>
