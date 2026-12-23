@@ -55,7 +55,7 @@
   <summary xml:lang="it">Interfaccia di emulazione Libretro per Plasma</summary>
   <summary xml:lang="ka">Libretro-ის ემულაციის წინაბოლო Plasma-სთვის</summary>
   <summary xml:lang="ko">Plasma용 libretro 에뮬레이션 프론트엔드</summary>
-  <summary xml:lang="lv">„Libretro“ emulācijas priekšsistēma „Plasma“ darbvirsmai</summary>
+  <summary xml:lang="lv">„Plasma“ Libretro emulācijas priekšsistēma</summary>
   <summary xml:lang="nb">Libretro-emuleringsgrenseflate for Plasma</summary>
   <summary xml:lang="nl">Emulatie-frontend  van Libretro voor Plasma</summary>
   <summary xml:lang="pt-BR">Frontend do emulador Libretro para o Plasma</summary>
@@ -92,7 +92,7 @@
     <p xml:lang="it">KRetro è un'interfaccia Libretro scritta in Qt/Kirigami, progettata per Plasma Desktop, Mobile e Bigscreen.</p>
     <p xml:lang="ka">KRetro წარმოადგენს Libretro-ის წინაბოლოს და დაწერილია Qt/Kirigami-ის გამოყენებით. განკუთვნილია Plasma Desktop, Plasma Mobile და Plasma Bigscreen-სთვის.</p>
     <p xml:lang="ko">KRetro는 Qt/Kirigami로 작성된 Libretro 프론트엔드입니다. Plasma 데스크톱, 모바일, 큰 화면에서 사용할 수 있습니다.</p>
-    <p xml:lang="lv">„KRetro“ ir „Libretro“ priekšsistēma, kas izstrādāta ar „Qt“/„Kirigami“ un paredzēta „Plasma Desktop“, „Mobile“ un „Bigscreen“.</p>
+    <p xml:lang="lv">„KRetro“ ir Libretro priekšsistēma, kas uzrakstīta ar Qt/Kirigami un paredzēta „Plasma Desktop“, „Plasma Mobile“ un „Plasma Bigscreen“.</p>
     <p xml:lang="nl">KRetro is een Libretro-frontend geschreven in Qt/Kirigami, ontworpen voor Plasma bureaublad, Mobiel en Bigscreen.</p>
     <p xml:lang="pt-BR">KRetro é um frontend do Libretro escrito em Qt/Kirigami, projetado para o Plasma Desktop, Mobile e Bigscreen.</p>
     <p xml:lang="ru">KRetro — оболочка Libretro, написанная на Qt/Kirigami и предназначенная для Plasma Desktop, Mobile и Bigscreen.</p>
@@ -121,7 +121,7 @@
     <p xml:lang="it">Permette di giocare ai giochi per console retro fornendo una ROM e un core Libretro.</p>
     <p xml:lang="ka">ის საშუალებას გაძლევთ, ითამაშოთ რეტრო კონსოლის თამაშები ROM-ის და Libtretro-ის ბირთვის საშუალებით.</p>
     <p xml:lang="ko">롬 파일과 Libretro 코어를 통해서 고전 게임을 즐길 수 있습니다.</p>
-    <p xml:lang="lv">Tā ļauj spēlēt spēles, kas ir veidots retro konsulēm, nodrošinot ROM un „Libretro“ kodolu.</p>
+    <p xml:lang="lv">Tā ļauj spēlēt retro konsoļu spēles, nodrošinot ROM un Libretro kodolu.</p>
     <p xml:lang="nl">Het biedt u games te spelen voor retroconsoles door een ROM en Libretro-core te leveren.</p>
     <p xml:lang="pt-BR">Ele permite que você jogue jogos de consoles retrô fornecendo uma ROM e um núcleo Libretro.</p>
     <p xml:lang="ru">Позволяет играть в игры для ретроконсолей: достаточно указать образ ROM и ядро Libretro.</p>
@@ -153,6 +153,7 @@
       <caption xml:lang="it">Mobile - Raccolta giochi</caption>
       <caption xml:lang="ka">მობილური - თამაშების ბიბლიოთეკა</caption>
       <caption xml:lang="ko">모바일 - 게임 라이브러리</caption>
+      <caption xml:lang="lv">Mobilā ierīce — spēļu bibliotēka</caption>
       <caption xml:lang="nb">Mobil – spillbibliotek</caption>
       <caption xml:lang="nl">Mobiel - Spellenbibliotheek</caption>
       <caption xml:lang="pt-BR">Celular - Biblioteca de jogos</caption>
@@ -186,6 +187,7 @@
       <caption xml:lang="it">Desktop - Raccolta giochi</caption>
       <caption xml:lang="ka">კომპიუტერი - თამაშების ბიბლიოთეკა</caption>
       <caption xml:lang="ko">데스크톱 - 게임 라이브러리</caption>
+      <caption xml:lang="lv">Darbvirsma — spēļu bibliotēka</caption>
       <caption xml:lang="nb">Skrivebord – spillbibliotek</caption>
       <caption xml:lang="nl">Bureaublad - Spellenbibilotheek</caption>
       <caption xml:lang="pt-BR">Desktop - Biblioteca de jogos</caption>
@@ -219,6 +221,7 @@
       <caption xml:lang="it">Mobile - Lettore di giochi</caption>
       <caption xml:lang="ka">მობილური - თამაშის მოთამაშე</caption>
       <caption xml:lang="ko">모바일 - 게임 플레이어</caption>
+      <caption xml:lang="lv">Mobilā ierīce — spēļu atskaņotājs</caption>
       <caption xml:lang="nl">Mobiel - Speler van games</caption>
       <caption xml:lang="pt-BR">Celular - Jogador</caption>
       <caption xml:lang="ru">Мобильная версия — игровой экран</caption>
@@ -251,6 +254,7 @@
       <caption xml:lang="it">Desktop - Lettore di giochi</caption>
       <caption xml:lang="ka">კომპიუტერი - თამაშის მოთამაშე</caption>
       <caption xml:lang="ko">데스크톱 - 게임 플레이어</caption>
+      <caption xml:lang="lv">Darbvirsma — spēļu atskaņotājs</caption>
       <caption xml:lang="nl">Bureaublad - Speler van games</caption>
       <caption xml:lang="pt-BR">Desktop - Jogador</caption>
       <caption xml:lang="ru">Настольная версия — игровой экран</caption>
@@ -283,6 +287,7 @@
       <caption xml:lang="it">Mobile - Gestore slot di salvataggio</caption>
       <caption xml:lang="ka">მობილური - სლოტების მმართველის შენახვა</caption>
       <caption xml:lang="ko">모바일 - 저장 슬롯 관리자</caption>
+      <caption xml:lang="lv">Mobilā ierīce — saglabājumu slotu pārvaldnieks</caption>
       <caption xml:lang="nl">Mobiele - Slots van beheerder opslaan</caption>
       <caption xml:lang="pt-BR">Celular - Gerenciador de Slots Salvos</caption>
       <caption xml:lang="ru">Мобильная версия — управление ячейками сохранений</caption>
@@ -314,6 +319,7 @@
       <caption xml:lang="it">Desktop - Gestore slot di salvataggio</caption>
       <caption xml:lang="ka">კომპიუტერი - სლოტების მმართველის შენახვა</caption>
       <caption xml:lang="ko">데스크톱 - 저장 슬롯 관리자</caption>
+      <caption xml:lang="lv">Darbvirsma — saglabājumu slotu pārvaldnieks</caption>
       <caption xml:lang="nl">Bureaublad - Slots van beheerder opslaan</caption>
       <caption xml:lang="pt-BR">Desktop - Gerenciador de Slots Salvos</caption>
       <caption xml:lang="ru">Настольная версия — управление ячейками сохранений</caption>
@@ -352,6 +358,7 @@
         <p xml:lang="it">Prima versione alfa!</p>
         <p xml:lang="ka">პირველი ალფა ვერსია!</p>
         <p xml:lang="ko">첫 알파 릴리스!</p>
+        <p xml:lang="lv">Pirmais alfa laidiens!</p>
         <p xml:lang="nl">Eerste alfa-uitgave!</p>
         <p xml:lang="pt-BR">Primeiro lançamento alfa!</p>
         <p xml:lang="ru">Первый альфа-выпуск.</p>
